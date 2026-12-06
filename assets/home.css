@@ -1,0 +1,21 @@
+/* Homepage layer on top of site.css (the Folia reader base): plain lists, publication rows, ledger. */
+.intro{padding:clamp(2rem,6vw,4rem) 0 1rem;max-width:46rem}
+.sec{max-width:46rem;margin:0 0 2.8rem}.sec p{margin:0 0 1em}
+.sec h2.lab{display:flex;gap:.6rem;align-items:baseline;border-bottom:1px solid var(--hair);padding-bottom:.4rem;margin:0 0 1rem}
+.sec h2.lab .n{color:var(--muted);font-weight:400;letter-spacing:0}
+.sec h3{font:700 1rem var(--sans);letter-spacing:-.01em;margin:1.8rem 0 .4rem}
+ul.pubs,ul.plain,ol.ledger{list-style:none;margin:0;padding:0}
+.pub,.plain li{display:block;padding:.65rem 0;border-bottom:1px solid var(--hair)}
+.pub .t,.plain .t{display:block;font:1.02rem/1.4 var(--serif);color:var(--text)}
+.pub .a,.pub .v,.plain .v{display:block;font:.82rem/1.5 var(--sans);color:var(--muted)}
+.pub .a b{color:var(--text);font-weight:500}
+.chk{font:500 .66rem var(--sans);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--hair);padding:.05rem .35rem;margin-left:.4rem;color:var(--muted);white-space:nowrap}
+.ledger .row{display:grid;grid-template-columns:3.4rem 1fr;gap:.6rem}
+.ledger .yr{font:700 .95rem var(--sans);color:var(--accent);padding-top:.7rem}
+.ledger .kind{display:inline-block;font:500 .66rem var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:-.4rem 0 .6rem}
+footer.m{max-width:46rem;margin:3rem 0;padding-top:1rem;border-top:1px solid var(--hair)}footer.m p{margin:0 0 .5rem}
+@media(max-width:640px){.nav{display:none}}
+details.old{margin-top:1.4rem}details.old>summary{cursor:pointer;font:500 .9rem var(--sans);color:var(--accent);padding:.4rem 0}
+.cv .t{font-family:var(--sans);font-weight:500}
+.sec p{font:var(--read)/1.65 var(--serif)}.sec p.m{font:.85rem/1.5 var(--sans)}
+.enum{font:var(--read)/1.7 var(--serif)}
