@@ -1,6 +1,6 @@
 (function(){
   var d=document.documentElement,K='folia2',mq=matchMedia('(prefers-color-scheme:dark)');
-  var S=Object.assign({pref:'auto',tones:{day:0,night:0},size:0,font:'serif',depth:2},(function(){try{return JSON.parse(localStorage[K]||'{}')}catch(e){return{}}})());
+  var S=Object.assign({pref:'day',tones:{day:0,night:0},size:0,font:'serif',depth:2},(function(){try{return JSON.parse(localStorage[K]||'{}')}catch(e){return{}}})());
   var NT={day:4,night:3};
   function save(){try{localStorage[K]=JSON.stringify(S)}catch(e){}}
   function mode(){return S.pref==='auto'?(mq.matches?'night':'day'):S.pref}
