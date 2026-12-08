@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xserban.github.io/sitemap.xml
