@@ -6,4 +6,7 @@
   <sitemap>
     <loc>https://xserban.github.io/folia/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://xserban.github.io/llm-atlas/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
